@@ -1,0 +1,6 @@
+# Expo's Metro/Babel resolves preset plugins (e.g. babel-preset-expo's
+# @babel/plugin-transform-react-jsx) from a flat node_modules. Bun's default
+# "isolated" linker hides those transitive plugins, breaking the first boot.
+# Hoist so the toolchain resolves them. Keep this for every clone.
+[install]
+linker = "hoisted"

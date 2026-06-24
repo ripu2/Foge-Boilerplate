@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# bun
+bun.lockb
+
+# expo / react native
+.expo/
+dist/
+web-build/
+*.orig.*
+*.tsbuildinfo
+apps/mobile/expo-env.d.ts
+
+# native build output
+ios/
+android/
+*.apk
+*.aab
+*.ipa
+
+# supabase local stack
+supabase/.branches/
+supabase/.temp/
+supabase/snippets/
+
+# env / secrets
+.env
+.env*.local
+
+# local editor / agent settings
+.claude/settings.local.json
+
+# misc / os
+.DS_Store
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
